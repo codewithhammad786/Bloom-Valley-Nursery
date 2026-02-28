@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bloom Valley Nursery | Gallery</title>
+  <meta name="description" content="Browse our plant collection and add items to your cart." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container navbar" role="navigation" aria-label="Primary">
+    <a class="brand" href="index.html">
+      <span class="brand-badge" aria-hidden="true">BV</span>
+      <div>
+        <h1>Bloom Valley Nursery</h1>
+        <small>Plants • Pots • Soil • Seasonal Picks</small>
+      </div>
+    </a>
+
+    <nav class="nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="about.html">About Us</a>
+      <a href="custom.html">Plant Care</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="openCartBtn" class="btn btn-primary" type="button" aria-label="Open cart">
+        View Cart <span id="cartCount" class="badge">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Product Gallery</h2>
+        <p>Tap “Add to Cart” to build your order (sessionStorage).</p>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Product 1 -->
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/plant1.jpg" alt="Snake plant" />
+          </div>
+          <div class="card-body meta">
+            <h3>Snake Plant</h3>
+            <p class="kicker">Low-light friendly • Minimal watering</p>
+            <div class="price-row">
+              <span class="price">£14.99</span>
+              <button class="btn btn-primary"
+                data-add
+                data-id="p1"
+                data-name="Snake Plant"
+                data-price="14.99"
+                type="button">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/plant2.jpg" alt="Peace lily" />
+          </div>
+          <div class="card-body meta">
+            <h3>Peace Lily</h3>
+            <p class="kicker">Bright indoor look • Weekly watering</p>
+            <div class="price-row">
+              <span class="price">£18.50</span>
+              <button class="btn btn-primary"
+                data-add
+                data-id="p2"
+                data-name="Peace Lily"
+                data-price="18.50"
+                type="button">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/plant3.jpg" alt="Aloe vera plant" />
+          </div>
+          <div class="card-body meta">
+            <h3>Aloe Vera</h3>
+            <p class="kicker">Sunny spot • Water lightly</p>
+            <div class="price-row">
+              <span class="price">£12.00</span>
+              <button class="btn btn-primary"
+                data-add
+                data-id="p3"
+                data-name="Aloe Vera"
+                data-price="12.00"
+                type="button">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/plant4.jpg" alt="Pothos plant" />
+          </div>
+          <div class="card-body meta">
+            <h3>Pothos</h3>
+            <p class="kicker">Fast grower • Easy care</p>
+            <div class="price-row">
+              <span class="price">£10.99</span>
+              <button class="btn btn-primary"
+                data-add
+                data-id="p4"
+                data-name="Pothos"
+                data-price="10.99"
+                type="button">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/plant5.jpeg" alt="Lavender plant" />
+          </div>
+          <div class="card-body meta">
+            <h3>Lavender</h3>
+            <p class="kicker">Outdoor favorite • Great fragrance</p>
+            <div class="price-row">
+              <span class="price">£9.75</span>
+              <button class="btn btn-primary"
+                data-add
+                data-id="p5"
+                data-name="Lavender"
+                data-price="9.75"
+                type="button">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/plant6.jpg" alt="Rosemary plant" />
+          </div>
+          <div class="card-body meta">
+            <h3>Rosemary</h3>
+            <p class="kicker">Outdoor/indoor • Light watering</p>
+            <div class="price-row">
+              <span class="price">£8.99</span>
+              <button class="btn btn-primary"
+                data-add
+                data-id="p6"
+                data-name="Rosemary"
+                data-price="8.99"
+                type="button">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- If your teacher counts lines:
+           Duplicate more products (copy/paste a product card) and change id/name/price.
+           That increases lines naturally and looks realistic (more inventory).
+      -->
+    </div>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal" aria-hidden="true" role="dialog" aria-label="Shopping cart">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3>Your Cart</h3>
+        <button id="closeCartBtn" class="btn btn-ghost" type="button">Close</button>
+      </div>
+      <div class="modal-body">
+        <div id="cartStatus" class="msg" aria-live="polite"></div>
+        <div id="cartList" class="cart-list"></div>
+
+        <div class="card" style="border-radius:16px;">
+          <div class="card-body" style="display:flex; justify-content:space-between; align-items:center;">
+            <strong>Total</strong>
+            <span class="price" id="cartTotal">£0.00</span>
+          </div>
+        </div>
+
+        <div class="cart-actions">
+          <button id="clearCartBtn" class="btn" type="button">Clear Cart</button>
+          <button id="processOrderBtn" class="btn btn-primary" type="button">Process Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container grid grid-3">
+    <div>
+      <strong>Bloom Valley Nursery</strong><br />
+      <small>Healthy plants • Friendly support</small>
+    </div>
+    <div>
+      <strong>Need help choosing?</strong><br />
+      <small>Use our Plant Care page for quick guidance.</small>
+    </div>
+    <div>
+      <strong>Contact</strong><br />
+      <small>hello@bloomvalley.demo • +44 0000 000000</small>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

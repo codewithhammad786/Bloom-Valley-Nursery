@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bloom Valley Nursery | About Us</title>
+  <meta name="description" content="Learn about Bloom Valley Nursery and contact us for questions or custom orders." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container navbar" role="navigation" aria-label="Primary">
+    <a class="brand" href="index.html">
+      <span class="brand-badge" aria-hidden="true">BV</span>
+      <div>
+        <h1>Bloom Valley Nursery</h1>
+        <small>Plants • Pots • Soil • Seasonal Picks</small>
+      </div>
+    </a>
+
+    <nav class="nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html" aria-current="page">About Us</a>
+      <a href="custom.html">Plant Care</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="openCartBtn" class="btn btn-primary" type="button" aria-label="Open cart">
+        View Cart <span id="cartCount" class="badge">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container grid grid-2">
+      <article class="card">
+        <div class="card-body">
+          <h2>About Bloom Valley Nursery</h2>
+          <p class="help">
+            Bloom Valley Nursery is a small business focused on healthy plants, honest guidance,
+            and seasonal collections for indoor and outdoor spaces.
+          </p>
+
+          <div class="grid">
+            <div class="pill">Locally sourced where possible</div>
+            <div class="pill">Beginner-friendly advice</div>
+            <div class="pill">Custom gift bundles</div>
+          </div>
+
+          <hr style="border:none;border-top:1px solid rgba(0,0,0,.08); margin:1rem 0;" />
+
+          <h3>Visit Us</h3>
+          <p class="help">
+            Address: 12 Greenway Lane, Bloomtown<br />
+            Hours: Mon–Sat 9am–6pm • Sun 10am–4pm
+          </p>
+
+          <a class="btn btn-ghost" href="gallery.html">Browse the Gallery</a>
+        </div>
+      </article>
+
+      <aside class="card">
+        <div class="card-body">
+          <h2>Contact Us / Custom Orders</h2>
+          <p class="help">
+            Use this form to ask about products, request a custom order, or get care recommendations.
+            (Submissions are stored in <strong>localStorage</strong> for this Touchstone demo.)
+          </p>
+
+          <form id="contactForm" class="form" novalidate>
+            <div class="field">
+              <label for="cName">Full name</label>
+              <input id="cName" name="cName" type="text" placeholder="Your name" autocomplete="name" required />
+            </div>
+
+            <div class="field">
+              <label for="cEmail">Email</label>
+              <input id="cEmail" name="cEmail" type="email" placeholder="name@email.com" autocomplete="email" required />
+            </div>
+
+            <div class="field">
+              <label for="cPhone">Phone (optional)</label>
+              <input id="cPhone" name="cPhone" type="tel" placeholder="+44 ..." autocomplete="tel" />
+              <div class="help">Optional, but helpful if you prefer a call back.</div>
+            </div>
+
+            <div class="field">
+              <label for="cTopic">Topic</label>
+              <select id="cTopic" name="cTopic" required>
+                <option value="">Select a topic</option>
+                <option value="Product availability">Product availability</option>
+                <option value="Custom order">Custom order</option>
+                <option value="Plant care question">Plant care question</option>
+                <option value="Bulk purchase">Bulk purchase</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="cDetails">Message</label>
+              <textarea id="cDetails" name="cDetails" placeholder="Tell us what you need (size, quantity, budget, delivery date, etc.)" required></textarea>
+              <div class="help">Please write at least 10 characters.</div>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <div id="contactMsg" class="msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal" aria-hidden="true" role="dialog" aria-label="Shopping cart">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3>Your Cart</h3>
+        <button id="closeCartBtn" class="btn btn-ghost" type="button">Close</button>
+      </div>
+      <div class="modal-body">
+        <div id="cartStatus" class="msg" aria-live="polite"></div>
+        <div id="cartList" class="cart-list"></div>
+
+        <div class="card" style="border-radius:16px;">
+          <div class="card-body" style="display:flex; justify-content:space-between; align-items:center;">
+            <strong>Total</strong>
+            <span class="price" id="cartTotal">£0.00</span>
+          </div>
+        </div>
+
+        <div class="cart-actions">
+          <button id="clearCartBtn" class="btn" type="button">Clear Cart</button>
+          <button id="processOrderBtn" class="btn btn-primary" type="button">Process Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container grid grid-3">
+    <div>
+      <strong>Bloom Valley Nursery</strong><br />
+      <small>We love helping customers succeed with plants.</small>
+    </div>
+    <div>
+      <strong>Accessibility</strong><br />
+      <small>Readable text, strong contrast, and clear form labels.</small>
+    </div>
+    <div>
+      <strong>Need tips?</strong><br />
+      <small><a href="custom.html">Visit Plant Care</a></small>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bloom Valley Nursery | Home</title>
+  <meta name="description" content="Bloom Valley Nursery — plants, pots, soil, and seasonal collections. Visit us in person or browse our gallery." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container navbar" role="navigation" aria-label="Primary">
+    <a class="brand" href="index.html">
+      <span class="brand-badge" aria-hidden="true">BV</span>
+      <div>
+        <h1>Bloom Valley Nursery</h1>
+        <small>Plants • Pots • Soil • Seasonal Picks</small>
+      </div>
+    </a>
+
+    <nav class="nav" aria-label="Main menu">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About Us</a>
+      <a href="custom.html">Plant Care</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="openCartBtn" class="btn btn-primary" type="button" aria-label="Open cart">
+        View Cart <span id="cartCount" class="badge" aria-label="Cart has 0 item(s)">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container hero-wrap">
+      <div class="hero-main">
+        <div class="inner">
+          <span class="pill">Local • Fresh • Hand-picked</span>
+          <h2>Bring life to your home with healthy, vibrant plants.</h2>
+          <p>
+            Bloom Valley Nursery helps you choose the right plants for your space. Explore our seasonal collection,
+            get simple care tips, and visit us for expert advice.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="gallery.html">Browse Products</a>
+            <a class="btn btn-ghost" href="about.html">Visit & Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-side" aria-label="Quick info">
+        <div class="hero-tile">
+          <strong>Open Today</strong>
+          <span>Mon–Sat: 9am–6pm • Sun: 10am–4pm</span>
+        </div>
+        <div class="hero-tile">
+          <strong>Custom Orders</strong>
+          <span>Need a gift bundle or bulk plants? Send a request on the About page.</span>
+        </div>
+        <div class="hero-tile">
+          <strong>Seasonal Spotlight</strong>
+          <span>Low-light indoor plants + winter hardy outdoor picks.</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured this week</h2>
+        <p>Popular picks customers love right now.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/plant1.jpeg" alt="Snake plant in a modern pot" />
+          </div>
+          <div class="card-body meta">
+            <h3>Snake Plant</h3>
+            <p class="kicker">Low maintenance • Great for beginners</p>
+            <div class="price-row">
+              <span class="price">£14.99</span>
+              <a class="btn btn-ghost" href="gallery.html">View in Gallery</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/plant2.jpg" alt="Peace lily with glossy green leaves" />
+          </div>
+          <div class="card-body meta">
+            <h3>Peace Lily</h3>
+            <p class="kicker">Bright indoor look • Weekly watering</p>
+            <div class="price-row">
+              <span class="price">£18.50</span>
+              <a class="btn btn-ghost" href="gallery.html">View in Gallery</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product">
+          <div class="thumb">
+            <img src="assets/images/nursery.jpg" alt="Bloom Valley Nursery plant shelves" />
+          </div>
+          <div class="card-body meta">
+            <h3>Visit In-Store</h3>
+            <p class="kicker">See more varieties + ask our team</p>
+            <div class="price-row">
+              <span class="price">Free Advice</span>
+              <a class="btn btn-primary" href="about.html">Get Directions</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+
+           (Comments do not affect the website.)
+      -->
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-2">
+      <div class="card">
+        <div class="card-body">
+          <h2>Subscribe for seasonal tips</h2>
+          <p class="help">
+            Get monthly plant care tips, local availability updates, and seasonal offers.
+            (This demo stores emails in <strong>localStorage</strong>.)
+          </p>
+
+          <form class="form" id="subscribeForm" novalidate>
+            <div class="field">
+              <label for="subscribeEmail">Email address</label>
+              <input id="subscribeEmail" name="subscribeEmail" type="email" placeholder="name@email.com" autocomplete="email" required />
+            </div>
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+            <div id="subscribeMsg" class="msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h2>Why Bloom Valley?</h2>
+          <p class="help">
+            We focus on healthy stock, honest guidance, and plants that fit your lifestyle.
+            Whether you want low-light indoor plants or outdoor seasonal color, we can help.
+          </p>
+
+          <div class="grid">
+            <div class="pill">Beginner-friendly options</div>
+            <div class="pill">Indoor + outdoor selection</div>
+            <div class="pill">Gift bundles & custom orders</div>
+          </div>
+
+          <div style="margin-top:1rem;">
+            <a class="btn btn-ghost" href="custom.html">Read Plant Care Tips</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Modal (View Cart requirement) -->
+  <div id="cartModal" class="modal" aria-hidden="true" role="dialog" aria-label="Shopping cart">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3>Your Cart</h3>
+        <button id="closeCartBtn" class="btn btn-ghost" type="button">Close</button>
+      </div>
+      <div class="modal-body">
+        <div id="cartStatus" class="msg" aria-live="polite"></div>
+        <div id="cartList" class="cart-list"></div>
+
+        <div class="card" style="border-radius:16px;">
+          <div class="card-body" style="display:flex; justify-content:space-between; align-items:center;">
+            <strong>Total</strong>
+            <span class="price" id="cartTotal">£0.00</span>
+          </div>
+        </div>
+
+        <div class="cart-actions">
+          <button id="clearCartBtn" class="btn" type="button">Clear Cart</button>
+          <button id="processOrderBtn" class="btn btn-primary" type="button">Process Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container grid grid-3">
+    <div>
+      <strong>Bloom Valley Nursery</strong><br />
+      <small>Fresh plants • Friendly guidance • Seasonal picks</small>
+    </div>
+    <div>
+      <strong>Contact</strong><br />
+      <small>Phone: +44 0000 000000<br />Email: hello@bloomvalley.demo</small>
+    </div>
+    <div>
+      <strong>Visit</strong><br />
+      <small>12 Greenway Lane, Bloomtown<br />Mon–Sat 9–6 • Sun 10–4</small>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
